@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fbutton="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="24.0dip" android:textColor="@color/colorPrimary_W" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_marginTop_Value" android:text="@string/wizard_Wizard_Comp_tip" />
+                <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" />
+                <TextView android:textSize="15.0dip" android:textColor="@color/w2_font" android:paddingLeft="27.0dip" android:paddingRight="27.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:text="@string/wizard_Whats_Next" android:fontFamily="sans-serif" />
+                <info.hoang8f.widget.FButton android:textColor="#ffffffff" android:id="@id/Btn_TransSystem_Complete" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="45.0dip" android:layout_marginRight="30.0dip" android:text="@string/wizard_View_on_Spy_Panel" android:onClick="btn_ViewSpyPanelOnClick" android:textAllCaps="false" fbutton:buttonColor="@color/colorPrimary_W" fbutton:cornerRadius="5.0dip" fbutton:shadowColor="@color/btn_shadow" fbutton:shadowEnabled="false" fbutton:shadowHeight="5.0dip" />
+                <info.hoang8f.widget.FButton android:textColor="#ffa2a2a2" android:id="@id/btn_UserApp" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="27.0dip" android:layout_marginTop="25.0dip" android:layout_marginRight="27.0dip" android:layout_marginBottom="30.0dip" android:text="@string/wizard_Continue_to_App" android:onClick="btn_Complete_UserAppClick" android:textAllCaps="false" fbutton:buttonColor="#ffffffff" fbutton:cornerRadius="5.0dip" fbutton:shadowColor="#ffd4d7d8" fbutton:shadowEnabled="false" fbutton:shadowHeight="5.0dip" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+                <TextView android:textSize="17.0dip" android:textColor="#ffa2a2a2" android:gravity="right" android:paddingTop="15.0dip" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="fill_parent" android:text="&lt;" android:fontFamily="sans-serif-smallcaps" android:textAlignment="center" />
+                <View android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                <TextView android:textSize="17.0dip" android:textColor="#ffa2a2a2" android:gravity="right" android:paddingTop="10.0dip" android:visibility="gone" android:layout_width="110.0dip" android:layout_height="fill_parent" android:text="Start" android:fontFamily="sans-serif-smallcaps" android:textAlignment="center" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="#ffa2a2a2" android:gravity="right" android:paddingTop="15.0dip" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="fill_parent" android:text="&lt;" android:fontFamily="sans-serif-smallcaps" android:textAlignment="center" />
+        <View android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textSize="17.0dip" android:textColor="#ffa2a2a2" android:gravity="center" android:layout_width="100.0dip" android:layout_height="fill_parent" android:text="@string/wizard_Next" android:onClick="btn_next_Complete_onClick" android:textAlignment="center" />
+    </LinearLayout>
+</LinearLayout>

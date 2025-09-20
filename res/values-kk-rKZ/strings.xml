@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">Күндердің айлық торы</string>
+    <string name="deleted_key">%1$s жойылды</string>
+    <string name="done_label">Дайын</string>
+    <string name="hour_picker_description">Сағаттардың дөңгелек жүгірткісі</string>
+    <string name="item_is_selected">%1$s таңдалды</string>
+    <string name="minute_picker_description">Минуттардың дөңгелек жүгірткісі</string>
+    <string name="select_day">Ай мен күнді таңдау</string>
+    <string name="select_hours">Сағат таңдау</string>
+    <string name="select_minutes">Минут таңдау</string>
+    <string name="select_year">Жыл таңдау</string>
+    <string name="year_picker_description">Жылдар тізімі</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">Ամսաթվի ընտրության պատուհան</string>
+    <string name="deleted_key">%1$s ջնջված</string>
+    <string name="done_label">Կատարված է</string>
+    <string name="hour_picker_description">Ժամերի ընտրություն թվատախտակից</string>
+    <string name="item_is_selected">%1$s ընտրված</string>
+    <string name="minute_picker_description">Րոպեների ընտրություն թվատախտակից</string>
+    <string name="select_day">Ընտրեք ամիսն ու օրը</string>
+    <string name="select_hours">Ընտրեք ժամերը</string>
+    <string name="select_minutes">Ընտրեք րոպեները</string>
+    <string name="select_year">Ընտրեք տարին</string>
+    <string name="year_picker_description">Տարիների ցանկը</string>
+</resources>

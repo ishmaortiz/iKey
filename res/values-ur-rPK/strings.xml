@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">دنوں کا ماہ کا گرڈ</string>
+    <string name="deleted_key">%1$s حذف ہوگیا</string>
+    <string name="done_label">ہوگیا</string>
+    <string name="hour_picker_description">گھنٹوں کا سرکلر سلائیڈر</string>
+    <string name="item_is_selected">%1$s منتخب ہوگیا</string>
+    <string name="minute_picker_description">منٹ کا سرکلر سلائیڈر</string>
+    <string name="select_day">مہینہ اور دن منتخب کریں</string>
+    <string name="select_hours">گھنٹے منتخب کریں</string>
+    <string name="select_minutes">منٹ منتخب کریں</string>
+    <string name="select_year">سال منتخب کریں</string>
+    <string name="year_picker_description">سال کی فہرست</string>
+</resources>

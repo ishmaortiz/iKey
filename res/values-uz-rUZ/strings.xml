@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">Oy kunlari jadvali</string>
+    <string name="deleted_key">%1$s o‘chirildi</string>
+    <string name="done_label">Tayyor</string>
+    <string name="hour_picker_description">Soat ko‘rsatkichli doira</string>
+    <string name="item_is_selected">%1$s tanlandi</string>
+    <string name="minute_picker_description">Daqiqa ko‘rsatkichli doira</string>
+    <string name="select_day">Oy va kunni tanlash</string>
+    <string name="select_hours">Soatni tanlash</string>
+    <string name="select_minutes">Daqiqani tanlash</string>
+    <string name="select_year">Yilni tanlash</string>
+    <string name="year_picker_description">Yillar ro‘yxati</string>
+</resources>

@@ -1,0 +1,241 @@
+.class public Lorg/apache/commons/math3/random/RandomAdaptor;
+.super Ljava/util/Random;
+.source "SourceFile"
+
+# interfaces
+.implements Lorg/apache/commons/math3/random/RandomGenerator;
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x20029f8358de5c39L
+
+
+# instance fields
+.field private final randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/util/Random;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/apache/commons/math3/random/RandomGenerator;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/util/Random;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    return-void
+.end method
+
+.method public static createAdaptor(Lorg/apache/commons/math3/random/RandomGenerator;)Ljava/util/Random;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lorg/apache/commons/math3/random/RandomAdaptor;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lorg/apache/commons/math3/random/RandomAdaptor;-><init>(Lorg/apache/commons/math3/random/RandomGenerator;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public nextBoolean()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextBoolean()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public nextBytes([B)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Lorg/apache/commons/math3/random/RandomGenerator;->nextBytes([B)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public nextDouble()D
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextDouble()D
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public nextFloat()F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextFloat()F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public nextGaussian()D
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextGaussian()D
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public nextInt()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextInt()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public nextInt(I)I
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    invoke-interface {v0, p1}, Lorg/apache/commons/math3/random/RandomGenerator;->nextInt(I)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public nextLong()J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lorg/apache/commons/math3/random/RandomGenerator;->nextLong()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public setSeed(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-interface {v0, p1}, Lorg/apache/commons/math3/random/RandomGenerator;->setSeed(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setSeed(J)V
+    .locals 1
+
+    .line 5
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    if-eqz v0, :cond_0
+
+    .line 6
+    invoke-interface {v0, p1, p2}, Lorg/apache/commons/math3/random/RandomGenerator;->setSeed(J)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setSeed([I)V
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lorg/apache/commons/math3/random/RandomAdaptor;->randomGenerator:Lorg/apache/commons/math3/random/RandomGenerator;
+
+    if-eqz v0, :cond_0
+
+    .line 4
+    invoke-interface {v0, p1}, Lorg/apache/commons/math3/random/RandomGenerator;->setSeed([I)V
+
+    :cond_0
+    return-void
+.end method

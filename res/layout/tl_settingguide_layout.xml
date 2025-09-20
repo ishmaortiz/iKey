@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="left|center" android:id="@id/tl_settging_guide" android:background="@color/colorPrimary_W" android:paddingLeft="15.0dip" android:layout_width="fill_parent" android:layout_height="55.0dip" android:text="@string/app_lable_Noti" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:layout_marginBottom="10.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="75.0dip" android:layout_height="wrap_content">
+            <Button android:layout_gravity="center_horizontal" android:id="@id/buttonDailyTimelimit" android:background="@drawable/btn_home_dailytime" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+            <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/textView_DailyTimelimit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/AB_DLT" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="75.0dip" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip">
+            <Button android:layout_gravity="center_horizontal" android:id="@id/buttonBedTimeblock" android:background="@drawable/btn_home_bedtime" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+            <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/textView_BedTimeblock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/AB_BTB" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="75.0dip" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip">
+            <Button android:layout_gravity="center_horizontal" android:id="@id/buttonSchoolTimelimit" android:background="@drawable/btn_home_homework" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+            <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/textView_SchoolTimelimit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/AB_HTB" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="75.0dip" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip">
+            <Button android:layout_gravity="center_horizontal" android:id="@id/buttonAppBlock" android:background="@drawable/btn_home_appblocker" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+            <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/textView_AppBlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_AppBlock" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:gravity="center" android:id="@id/textView1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/AB_BAAT" />
+    <TextView android:gravity="center" android:id="@id/textViewRem" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="40.0dip" android:layout_marginBottom="10.0dip" android:text="" />
+    <RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginRight="40.0dip">
+        <Spinner android:id="@id/timespinner" android:layout_width="wrap_content" android:layout_height="55.0dip" android:layout_alignParentLeft="true" />
+        <Button android:textSize="15.0dip" android:id="@id/countdownBTN" android:layout_width="100.0dip" android:layout_height="55.0dip" android:layout_marginRight="0.0dip" android:text="@string/AB_Unblock" android:layout_toRightOf="@id/timespinner" android:layout_centerVertical="true" android:textAlignment="center" />
+    </RelativeLayout>
+</LinearLayout>

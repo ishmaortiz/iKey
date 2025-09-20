@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preference_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/APB_HomeWrk_limit" android:key="AB_HomeWork_Switch" android:summary="@string/APB_HomeWrk_limit_SMY" android:defaultValue="false" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_HomeTIME_Start" android:key="AB_HomeWork_begin" android:summary="@string/APB_HomeWrk_start" android:dependency="AB_HomeWork_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_HomeTIME_End" android:key="AB_HomeWork_end" android:summary="@string/APB_HomeWrk_end" android:dependency="AB_HomeWork_Switch" app:iconSpaceReserved="false" />
+    <SwitchPreference android:title="@string/AB_AutoAddNewApps" android:key="AB_HomeWork_AutoAddNewApps" android:summary="@string/APB_INCLUDE_NEWAPPS" android:dependency="AB_HomeWork_Switch" android:defaultValue="true" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_UserApp" android:key="AB_HomeWork_UserApp" android:summary="@string/APB_USERAPP_SMY" android:dependency="AB_HomeWork_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_SystemApp" android:key="AB_HomeWork_SysApp" android:summary="@string/APB_SYSAPP_SMY" android:dependency="AB_HomeWork_Switch" app:iconSpaceReserved="false" />
+</PreferenceScreen>

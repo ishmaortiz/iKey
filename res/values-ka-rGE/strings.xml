@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">დღეების ბადე თვეზე</string>
+    <string name="deleted_key">%1$s წაიშალა</string>
+    <string name="done_label">დასრულდა</string>
+    <string name="hour_picker_description">წრიული სლაიდერის დამალვა</string>
+    <string name="item_is_selected">არჩეულია %1$s</string>
+    <string name="minute_picker_description">წუთების წრიული სლაიდერი</string>
+    <string name="select_day">აირჩიეთ თვე და რიცხვი</string>
+    <string name="select_hours">აირჩიეთ საათები</string>
+    <string name="select_minutes">აირჩიეთ წუთები</string>
+    <string name="select_year">აირჩიეთ წელი</string>
+    <string name="year_picker_description">წლის სია</string>
+</resources>

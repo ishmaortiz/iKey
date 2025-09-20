@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">ದಿನಗಳ ತಿಂಗಳಿನ ಗ್ರಿಡ್</string>
+    <string name="deleted_key">%1$s ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="done_label">ಮುಗಿದಿದೆ</string>
+    <string name="hour_picker_description">ಗಂಟೆಗಳ ವೃತ್ತಾಕಾರ ಸ್ಲೈಡರ್</string>
+    <string name="item_is_selected">%1$s ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="minute_picker_description">ನಿಮಿಷಗಳ ವೃತ್ತಾಕಾರ ಸ್ಲೈಡರ್</string>
+    <string name="select_day">ತಿಂಗಳು ಮತ್ತು ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_hours">ಗಂಟೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_minutes">ನಿಮಿಷಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_year">ವರ್ಷವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="year_picker_description">ವರ್ಷದ ಪಟ್ಟಿ</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preference_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/AB_Daily_Limit" android:key="AB_Daily_Switch" android:summary="@string/APB_DL_SMY" android:defaultValue="false" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_Time_allowed" android:key="AB_Daily_TimeAllow" android:summary="" android:dependency="AB_Daily_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_TA_W" android:key="AB_Daily_WK" android:summary="" android:dependency="AB_Daily_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/APB_DL_Break" android:key="AB_Daily_Pause" android:summary="@string/APB_DL_Break_SMY" android:dependency="AB_Daily_Switch" android:defaultValue="false" app:iconSpaceReserved="false" />
+    <SwitchPreference android:title="@string/AB_AutoAddNewApps" android:key="AB_Daily_AutoAddNewApps" android:summary="@string/APB_INCLUDE_NEWAPPS" android:dependency="AB_Daily_Switch" android:defaultValue="true" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_UserApp" android:key="AB_Daily_UserApp" android:summary="@string/APB_USERAPP_SMY" android:dependency="AB_Daily_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_SystemApp" android:key="AB_Daily_SysApp" android:summary="@string/APB_SYSAPP_SMY" android:dependency="AB_Daily_Switch" app:iconSpaceReserved="false" />
+</PreferenceScreen>

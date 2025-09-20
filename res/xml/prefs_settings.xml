@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:icon="@drawable/settings_logging" android:title="@string/Settings_Logging_Text" android:key="Settings_Logging" />
+    <Preference android:icon="@drawable/settings_app_block" android:title="@string/Home_AppBlock" android:key="Settings_Timelimit" />
+    <Preference android:icon="@drawable/settings_security" android:title="@string/SecurityBtn" android:key="Settings_Security" />
+    <Preference android:icon="@drawable/settings_cloud" android:title="@string/Settings_OnlineCloudPanel_Text" android:key="Settings_LiveControlPanel" />
+    <Preference android:icon="@drawable/settings_lanage" android:title="@string/Settings_Language_Text" android:key="Settings_Language" />
+    <Preference android:icon="@drawable/settings_un" android:title="@string/Settings_Uninstall_Text" android:key="Settings_Uninstall" />
+</PreferenceScreen>

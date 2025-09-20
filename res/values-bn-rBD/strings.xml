@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">দিন দিয়ে সংগঠিত মাসের গ্রিড</string>
+    <string name="deleted_key">%1$s মুছে ফেলা হয়েছে</string>
+    <string name="done_label">সম্পন্ন হয়েছে</string>
+    <string name="hour_picker_description">বৃত্তাকার ঘন্টা নির্বাচকের স্লাইডার</string>
+    <string name="item_is_selected">%1$s নির্বাচন করা হয়েছে</string>
+    <string name="minute_picker_description">বৃত্তাকার মিনিট নির্বাচকের স্লাইডার</string>
+    <string name="select_day">মাস এবং দিন নির্বাচন করুন</string>
+    <string name="select_hours">ঘন্টা নির্বাচন করুন</string>
+    <string name="select_minutes">মিনিট নির্বাচন করুন</string>
+    <string name="select_year">বছর নির্বাচন করুন</string>
+    <string name="year_picker_description">বছরের তালিকা</string>
+</resources>

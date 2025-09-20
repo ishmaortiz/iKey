@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fbutton="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="15.0dip" android:textColor="@color/w2_font" android:paddingLeft="27.0dip" android:paddingRight="27.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_marginTop_Value" android:text="@string/Wizard_Flow_ToolTipInfo" android:fontFamily="sans-serif" android:textAlignment="center" />
+            <TextView android:textSize="@dimen/activity_FontSize_Value" android:textColor="@color/colorPrimary_W" android:paddingLeft="@dimen/activity_padding_Value" android:paddingRight="@dimen/activity_padding_Value" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/wizard_Allow_BackApp" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/activity_padding_Value1" android:paddingRight="@dimen/activity_padding_Value1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <info.hoang8f.widget.FButton android:textColor="#ffffffff" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_margin="7.0dip" android:text="@string/wizard_Config" android:layout_weight="1.0" android:onClick="OnClick_Background_Floatwnd" android:textAllCaps="false" fbutton:buttonColor="@color/colorPrimary_W" fbutton:cornerRadius="5.0dip" fbutton:shadowColor="@color/btn_shadow" fbutton:shadowEnabled="false" fbutton:shadowHeight="5.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/GooglePlay_G_LineLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0dip" android:textColor="@color/w2_font" android:paddingLeft="27.0dip" android:paddingRight="27.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_marginTop_Value" android:text="@string/wizard_Security_Tip" android:fontFamily="sans-serif" android:textAlignment="center" />
+                <TextView android:textSize="@dimen/activity_FontSize_Value" android:textColor="@color/colorPrimary_W" android:id="@id/sec_Text_Toottip" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_marginTop_Value" android:text="@string/wizard_Google_Play" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/sec_layout_1" android:paddingLeft="25.0dip" android:paddingRight="25.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+                    <info.hoang8f.widget.FButton android:textColor="#ffffffff" android:id="@id/Config_GooglePlayProtect" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_margin="7.0dip" android:text="@string/wizard_Config" android:layout_weight="1.0" android:onClick="btn_Sec_Settings" android:textAllCaps="false" fbutton:buttonColor="@color/colorPrimary_W" fbutton:cornerRadius="5.0dip" fbutton:shadowColor="@color/btn_shadow" fbutton:shadowEnabled="false" fbutton:shadowHeight="5.0dip" />
+                    <info.hoang8f.widget.FButton android:textColor="#ffa2a2a2" android:id="@id/GooglePlay_Guide" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_margin="7.0dip" android:text="@string/wizard_ViewGuide" android:layout_weight="1.0" android:onClick="btn_GooglePlayProtect_Guide" android:textAllCaps="false" fbutton:buttonColor="#ffffffff" fbutton:cornerRadius="5.0dip" fbutton:shadowColor="#ffd4d7d8" fbutton:shadowEnabled="false" fbutton:shadowHeight="5.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip">
+        <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textSize="17.0sp" android:textColor="#ffa2a2a2" android:gravity="center" android:id="@id/win0_protect_next" android:layout_width="100.0dip" android:layout_height="fill_parent" android:text="@string/wizard_Next" android:onClick="btn_next_win0_protect_onClick" android:textAlignment="center" />
+    </LinearLayout>
+</LinearLayout>

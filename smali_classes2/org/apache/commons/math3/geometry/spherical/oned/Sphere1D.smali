@@ -1,0 +1,96 @@
+.class public Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+.implements Lorg/apache/commons/math3/geometry/Space;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$NoSubSpaceException;,
+        Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$LazyHolder;
+    }
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x1332d92L
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D;-><init>()V
+
+    return-void
+.end method
+
+.method public static getInstance()Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$LazyHolder;->access$000()Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method private readResolve()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$LazyHolder;->access$000()Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getDimension()I
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public getSubSpace()Lorg/apache/commons/math3/geometry/Space;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$NoSubSpaceException;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lorg/apache/commons/math3/geometry/spherical/oned/Sphere1D$NoSubSpaceException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
+.end method

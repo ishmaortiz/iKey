@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">Өдрүүдийг сараар</string>
+    <string name="deleted_key">%1$s устсан</string>
+    <string name="done_label">Дууссан</string>
+    <string name="hour_picker_description">Цаг гүйлгэгч</string>
+    <string name="item_is_selected">%1$s сонгогдсон</string>
+    <string name="minute_picker_description">Минут гүйлгэгч</string>
+    <string name="select_day">Сар болон өдрийг сонгоно уу</string>
+    <string name="select_hours">Цаг сонгоно уу</string>
+    <string name="select_minutes">Минут сонгоно уу</string>
+    <string name="select_year">Жилийг сонгоно уу</string>
+    <string name="year_picker_description">Жилийн жагсаалт</string>
+</resources>

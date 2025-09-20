@@ -1,0 +1,126 @@
+.class public Lorg/acra/collector/CustomDataCollector;
+.super Lorg/acra/collector/BaseReportFieldCollector;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    new-array v0, v0, [Lorg/acra/ReportField;
+
+    .line 3
+    .line 4
+    sget-object v1, Lorg/acra/ReportField;->CUSTOM_DATA:Lorg/acra/ReportField;
+
+    .line 5
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    aput-object v1, v0, v2
+
+    .line 8
+    .line 9
+    invoke-direct {p0, v0}, Lorg/acra/collector/BaseReportFieldCollector;-><init>([Lorg/acra/ReportField;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public collect(Lorg/acra/ReportField;Landroid/content/Context;Lm7/e;Lk7/b;Ln7/a;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "reportField"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lf6/i;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string p1, "context"
+
+    .line 7
+    .line 8
+    invoke-static {p2, p1}, Lf6/i;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    const-string p1, "config"
+
+    .line 12
+    .line 13
+    invoke-static {p3, p1}, Lf6/i;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string p1, "reportBuilder"
+
+    .line 17
+    .line 18
+    invoke-static {p4, p1}, Lf6/i;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-string p1, "target"
+
+    .line 22
+    .line 23
+    invoke-static {p5, p1}, Lf6/i;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    sget-object p1, Lorg/acra/ReportField;->CUSTOM_DATA:Lorg/acra/ReportField;
+
+    .line 27
+    .line 28
+    new-instance p2, Lorg/json/JSONObject;
+
+    .line 29
+    .line 30
+    invoke-virtual {p4}, Lk7/b;->e()Ljava/util/Map;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p3
+
+    .line 34
+    invoke-direct {p2, p3}, Lorg/json/JSONObject;-><init>(Ljava/util/Map;)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {p5, p1, p2}, Ln7/a;->k(Lorg/acra/ReportField;Lorg/json/JSONObject;)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+.end method
+
+.method public bridge synthetic enabled(Lm7/e;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Ls7/a;->a(Ls7/b;Lm7/e;)Z
+
+    move-result p1
+
+    return p1
+.end method

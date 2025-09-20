@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:stv="http://schemas.android.com/apk/res-auto">
+    <com.allen.library.SuperTextView android:id="@id/buttonChangePin" android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="changePin_onClick" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconWidth="15.0dip" stv:sLeftTextString="@string/Settings_ChangePin_Text" stv:sRightIconRes="@drawable/arrow_right_red" />
+    <com.allen.library.SuperTextView android:id="@id/buttonChangePassword" android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="changePasswd_onClick" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconWidth="15.0dip" stv:sLeftTextString="@string/Settings_ChangePasswd_Text" stv:sRightIconRes="@drawable/arrow_right_red" />
+    <com.allen.library.SuperTextView android:id="@id/checkBoxStatusbar" android:layout_width="fill_parent" android:layout_height="60.0dip" stv:sLeftIconHeight="40.0dip" stv:sLeftIconWidth="15.0dip" stv:sLeftTextString="@string/wizard_Display_Status_bar" stv:sLeftViewGravity="left_center" stv:sRightViewType="checkbox" />
+    <com.allen.library.SuperTextView android:id="@id/checkBoxLink" android:layout_width="fill_parent" android:layout_height="60.0dip" stv:sLeftIconHeight="40.0dip" stv:sLeftIconWidth="15.0dip" stv:sLeftTextString="@string/wizard_Display_Screen_ICON" stv:sRightViewType="checkbox" />
+</LinearLayout>

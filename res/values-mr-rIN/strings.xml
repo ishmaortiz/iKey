@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">दिवसांची महिना ग्रिड</string>
+    <string name="deleted_key">%1$s हटविली</string>
+    <string name="done_label">पूर्ण झाले</string>
+    <string name="hour_picker_description">तास परिपत्रक स्लायडर</string>
+    <string name="item_is_selected">%1$s निवडले</string>
+    <string name="minute_picker_description">मिनिटे परिपत्रक स्लायडर</string>
+    <string name="select_day">महिना आणि दिवस निवडा</string>
+    <string name="select_hours">तास निवडा</string>
+    <string name="select_minutes">मिनिटे निवडा</string>
+    <string name="select_year">वर्ष निवडा</string>
+    <string name="year_picker_description">वर्ष सूची</string>
+</resources>

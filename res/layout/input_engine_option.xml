@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:id="@id/radioGroup2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="5.0dip" android:layout_alignParentRight="true">
+        <RadioButton android:id="@id/radioBtnAccessKey" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Input_AccessDriver" />
+        <TextView android:id="@id/textinstallAcc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0px" android:text="@string/Input_AccessDriver_Notice" />
+        <RadioButton android:id="@id/radioBtncustomkeyboard" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/Input_customkeyboard_Text" />
+        <TextView android:id="@id/textinstallcustomkeyboard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0px" android:text="@string/Input_customkeyboardNotice_Text" />
+    </RadioGroup>
+</LinearLayout>

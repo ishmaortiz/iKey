@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preference_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/Home_AppBlock" android:key="App_Blocker_Switch" android:summary="@string/AppBlocker_SMY" android:defaultValue="false" app:iconSpaceReserved="false" />
+    <SwitchPreference android:title="@string/AB_AutoAddNewApps" android:key="App_Blocker_AutoAddNewApps" android:summary="@string/APB_INCLUDE_NEWAPPS" android:dependency="App_Blocker_Switch" android:defaultValue="true" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_UserApp" android:key="App_Blocker_UserApp" android:summary="@string/APB_USERAPP_SMY" android:dependency="App_Blocker_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_SystemApp" android:key="App_Blocker_SysApp" android:summary="@string/APB_SYSAPP_SMY" android:dependency="App_Blocker_Switch" app:iconSpaceReserved="false" />
+</PreferenceScreen>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">Grade mensual de días</string>
+    <string name="deleted_key">Eliminouse %1$s</string>
+    <string name="done_label">Feito</string>
+    <string name="hour_picker_description">Control de desprazamento circular das horas</string>
+    <string name="item_is_selected">Seleccionouse %1$s</string>
+    <string name="minute_picker_description">Control de desprazamento circular dos minutos</string>
+    <string name="select_day">Seleccionar mes e día</string>
+    <string name="select_hours">Seleccionar horas</string>
+    <string name="select_minutes">Seleccionar minutos</string>
+    <string name="select_year">Seleccionar ano</string>
+    <string name="year_picker_description">Lista de anos</string>
+</resources>

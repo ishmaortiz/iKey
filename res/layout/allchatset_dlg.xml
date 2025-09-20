@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#ff3754a4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/textViewAllchats" android:background="@color/light_gray" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/Home_Chats_Text" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomewhatsapp" android:background="@drawable/whatsapp" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomewhatsapp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_WhatsApp_Text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeSkype" android:background="@drawable/skype_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeSkype" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_Skype_Text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeViber" android:background="@drawable/viber_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeViber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_Viber_Text" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeKik" android:background="@drawable/kik_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeKik" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_Kik_Text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeHangout" android:background="@drawable/google_hangouts" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeHangout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_Hangouts_Text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeFaceBook" android:background="@drawable/facebookmessenger_128" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeFaceBook" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_FaceBook" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeWeChat" android:background="@drawable/wechat_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeWeChat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Clearlogs_WChat_Text" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeInstagram" android:background="@drawable/instagram_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeInstagram" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_Instagram" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeTelegram" android:background="@drawable/telegram_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeTelegram" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_Telegram" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeSnapChat" android:background="@drawable/snapchat_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeSnapChat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_SnapChat" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="90.0dip" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+                <Button android:layout_gravity="center_horizontal" android:id="@id/buttonHomeLineApp" android:background="@drawable/lineapp_64" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/textViewHomeLineApp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Home_LineApp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

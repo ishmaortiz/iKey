@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preference_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/APB_BedTime_Limit" android:key="AB_bedtime_Switch" android:summary="@string/APB_BedTime_Limit_SMY" android:defaultValue="false" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_DaysOfweeek" android:key="AB_bedtime_daysofweek" android:summary="@string/APB_BedTime_Limit_DAYS_SMY" android:dependency="AB_bedtime_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_BedtimeStart" android:key="AB_bedtime_begin" android:summary="@string/APB_BedTime_start" android:dependency="AB_bedtime_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_BedtimeEnd" android:key="AB_bedtime_end" android:summary="@string/APB_BedTime_end" android:dependency="AB_bedtime_Switch" app:iconSpaceReserved="false" />
+    <SwitchPreference android:title="@string/AB_AutoAddNewApps" android:key="AB_bedtime_AutoAddNewApps" android:summary="@string/APB_INCLUDE_NEWAPPS" android:dependency="AB_bedtime_Switch" android:defaultValue="true" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_UserApp" android:key="AB_bedtime_UserApp" android:summary="@string/APB_USERAPP_SMY" android:dependency="AB_bedtime_Switch" app:iconSpaceReserved="false" />
+    <Preference android:title="@string/AB_SystemApp" android:key="AB_bedtime_SysApp" android:summary="@string/APB_SYSAPP_SMY" android:dependency="AB_bedtime_Switch" app:iconSpaceReserved="false" />
+</PreferenceScreen>

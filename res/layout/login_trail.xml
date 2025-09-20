@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@drawable/bg_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:isScrollContainer="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/trail_line_Layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@drawable/liner_drawable" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="70.0dip" android:layout_marginRight="5.0dip">
+            <EditText android:textSize="15.0sp" android:textColor="#ff000000" android:id="@id/editTextLicenseKey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:hint="@string/Reg_EnterLicKey" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/text_reg_ToolTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:text="" />
+        </LinearLayout>
+        <Button android:textColor="#ff000000" android:layout_gravity="center_horizontal" android:id="@id/buttonLicenseKey" android:background="@drawable/button_drawable" android:padding="10.0dip" android:layout_width="130.0dip" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:text="@string/Reg_text" />
+    </LinearLayout>
+</ScrollView>

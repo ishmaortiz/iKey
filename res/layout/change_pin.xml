@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="24.0dip" android:textStyle="bold" android:id="@id/loginTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/ChangePin_Text" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/relativeLayoutOldPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/loginTV">
+            <TextView android:textSize="24.0dip" android:id="@id/textView12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\#" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <EditText android:id="@id/editTextOldPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="15.0dip" android:hint="@string/ChangePin_EnterOldPin_Text" android:singleLine="true" android:digits="\ 0123456789" android:layout_toRightOf="@id/textView12" android:layout_centerHorizontal="true" android:inputType="number" />
+            <TextView android:textSize="24.0dip" android:id="@id/textView123" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/relativeLayoutNewPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/relativeLayoutOldPin">
+            <TextView android:textSize="24.0dip" android:id="@id/textView12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\#" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <EditText android:id="@id/editTextNewPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="15.0dip" android:hint="@string/ChangePin_EnterNewdPin_Text" android:singleLine="true" android:digits="\ 0123456789" android:layout_toRightOf="@id/textView12" android:layout_centerHorizontal="true" android:inputType="number" />
+            <TextView android:textSize="24.0dip" android:id="@id/textView123" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/relativeLayoutConfirmNewPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/relativeLayoutNewPin">
+            <TextView android:textSize="24.0dip" android:id="@id/textView12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\#" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <EditText android:id="@id/editTextConfirmNewPin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="15.0dip" android:hint="@string/ChangePin_EnterConfirmdPin_Text" android:singleLine="true" android:digits="\ 0123456789" android:layout_toRightOf="@id/textView12" android:layout_centerHorizontal="true" android:inputType="number" />
+            <TextView android:textSize="24.0dip" android:id="@id/textView123" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/relativeLayoutConfirmNewPin" android:layout_centerHorizontal="true">
+            <Button android:id="@id/buttonSave" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ChangePassword_Change_Text" />
+            <Button android:id="@id/buttonCancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/Clearlogs_Back_Text" android:layout_toRightOf="@id/buttonSave" />
+        </RelativeLayout>
+    </RelativeLayout>
+</ScrollView>

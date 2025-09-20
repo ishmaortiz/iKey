@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:stv="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.allen.library.SuperTextView android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="onClick_Logging" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_logging" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/Settings_Logging_Text" stv:sRightIconRes="@drawable/arrow_right_red" />
+            <com.allen.library.SuperTextView android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="onClick_Appblock" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_app_block" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/Home_AppBlock" stv:sRightIconRes="@drawable/arrow_right_red" />
+            <com.allen.library.SuperTextView android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="onClick_Security" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_security" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/SecurityBtn" stv:sRightIconRes="@drawable/arrow_right_red" />
+            <com.allen.library.SuperTextView android:id="@id/checkBoxUpLogsOnlyWifi" android:layout_width="fill_parent" android:layout_height="60.0dip" stv:sCenterViewGravity="left_center" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_cloud" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/OnlineCloud_UploadLogs_Text" stv:sLeftViewGravity="left_center" stv:sRightViewType="checkbox" />
+            <com.allen.library.SuperTextView android:id="@id/id_setttings_debug" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="onClick_Debug" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_lanage" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/Settings_Debug_Text" stv:sRightIconRes="@drawable/arrow_right_red" />
+            <com.allen.library.SuperTextView android:layout_width="fill_parent" android:layout_height="60.0dip" android:onClick="onClick_Uninstall" stv:sDividerLineType="both" stv:sLeftIconHeight="40.0dip" stv:sLeftIconRes="@drawable/settings_un" stv:sLeftIconWidth="40.0dip" stv:sLeftTextString="@string/Settings_Uninstall_Text" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

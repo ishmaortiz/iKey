@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="day_picker_description">ຕາຕະລາງວັນທີ</string>
+    <string name="deleted_key">%1$s ຖືກລຶບແລ້ວ</string>
+    <string name="done_label">ແລ້ວໆ</string>
+    <string name="hour_picker_description">ໂຕໝຸນປັບຊົ່ວໂມງ</string>
+    <string name="item_is_selected">%1$s ຖືກເລືອກແລ້ວ</string>
+    <string name="minute_picker_description">ໂຕໝຸນປັບນາທີ</string>
+    <string name="select_day">ເລືອກເດືອນ ແລະ ວັນ</string>
+    <string name="select_hours">ເລືອກ​ຊົ່ວ​ໂມງ</string>
+    <string name="select_minutes">ເລືອກນາ​ທີ</string>
+    <string name="select_year">ເລືອກ​ປີ</string>
+    <string name="year_picker_description">ລາຍການປີ</string>
+</resources>

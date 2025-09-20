@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="left|center" android:id="@id/clshowlogs_title" android:background="@color/colorPrimary_W" android:paddingLeft="15.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="" />
+    </LinearLayout>
+    <WebView android:id="@id/textViewLogs_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>
